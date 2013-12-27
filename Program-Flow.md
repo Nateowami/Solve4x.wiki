@@ -1,5 +1,3 @@
-## Program Flow
-
 One of the first things you're going to wonder is how the program works (or currently, how it _doesn't_ work). I'll do my best to describe the general program flow.
 
 ***
