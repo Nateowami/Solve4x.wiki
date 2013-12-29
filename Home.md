@@ -3,4 +3,4 @@
 
 This wiki is intended for developers (or potential developers).
 
-Currently this is the only page. I'll add links to it as soon as other pages are created.
+Currently we just have [an article about program flow](https://github.com/Nateowami/Solve4x/wiki/Program-Flow). 
