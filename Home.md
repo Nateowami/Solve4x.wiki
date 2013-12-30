@@ -3,4 +3,8 @@
 
 This wiki is intended for developers (or potential developers).
 
-Currently we just have [an article about program flow](https://github.com/Nateowami/Solve4x/wiki/Program-Flow). 
+[Program Flow](https://github.com/Nateowami/Solve4x/wiki/Program-Flow). 
+[How the Solver Works](https://github.com/Nateowami/Solve4x/wiki/Solving)
+[Why We Use Carets in This Program](https://github.com/Nateowami/Solve4x/wiki/Why-Carets)
+
+And... that's all for now.
