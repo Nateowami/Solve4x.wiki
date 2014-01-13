@@ -1,4 +1,4 @@
-## Solve4x - a Java program to solve and explain algebra problems
+## Solve4x - An audio-visual algebra solver
 ### But that doesn't mean you have to be really good at algebra to contribute
 
 This wiki is intended for developers.
