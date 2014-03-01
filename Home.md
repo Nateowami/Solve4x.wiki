@@ -7,5 +7,5 @@ This wiki is intended for developers.
 
 [Program Flow](https://github.com/Nateowami/Solve4x/wiki/Program-Flow)  
 [How the Solver Works](https://github.com/Nateowami/Solve4x/wiki/Solving)  
-[Why We Use Carets in This Program](https://github.com/Nateowami/Solve4x/wiki/Why-Carets) (does not say that they may no longer be used soon, which they may!)
+[Why We Use Carets in This Program](https://github.com/Nateowami/Solve4x/wiki/Why-Carets) (does not say that they may no longer be used soon, which they may!)  
 [Creating an Algorithm](https://github.com/Nateowami/Solve4x/wiki/Creating-an-Algorithm)
