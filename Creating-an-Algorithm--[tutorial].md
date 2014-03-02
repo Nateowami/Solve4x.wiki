@@ -64,8 +64,9 @@ That's pretty much it. getSmarts() tells how good of an idea it is to use the Al
 ### Making the Solver Use Your Algorithm
 While writing an Algorithm it's a good idea have it working so you can test it. To do this, first figure out the function of your Algorithm. In the example of combining like terms, it could work on a single expression, or on an equation. Some Algorithm(s), however, would only be applicable to an equation (e.g. subtracting something from both sides of the equation). **You need to decide which of these categories your Algorithm falls under.** Go to com.github.nateowami.solve4x.solver.Solver. If your Algorithm can work on expressions, go to Solver.getSimplifyingList() and add `algorList.add((Algorithm) new MyAlgorithm());`. Otherwise add it to Solver.getSolvingList(). All we're doing here is adding the Algorithm to an ArrayList of Algorithms. 
 **Note:** If you add your Algorithm to Solver.getSimplifyingList() it will be used for equations **and** expressions.
+**Note 2:** If you have any trouble (or if you don't) it's a good idea to create a new issue and give it the "algorithm" tag.
 ### More resources. 
-For an example of a working Algorithm, checkout com.github.nateowami.solve4x.solver.algorithm.CombineLikeTerms.
+For an example of a working Algorithm, checkout com.github.nateowami.solve4x.solver.algorithm.CombineLikeTerms. 
 ### WARNING!!!
 * **Some of the above information is likely to change. For example, Term will likely soon store the entire exponent in a Number object for easier use.**
 * **Steps may soon require you to pass them a list of Equations, rather than an array of Strings.**
