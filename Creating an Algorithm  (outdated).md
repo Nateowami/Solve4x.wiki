@@ -1,3 +1,5 @@
+**NOTE: this information is completely outdated, but it's too soon to be rewritten. You can safely ignore it.**
+
 This is a simple guide for creating a solving algorithm for Solve4x. You don't have to know much about how the solver works to work on the algorithms that power it. They're quite separate, and it is the solver's job to decide when to use an algorithm (of course, the individual algorithms give it a little info in order to make that decision). Let's get started. Don't be scared; we're not working on Blender's soft body physics engine!
 
 ***
