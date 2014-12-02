@@ -56,7 +56,9 @@ We've looked at the structure of an algorithm, we've looked at the methods avail
 Once all the coefficients are added we construct a `Step`. The constructor is `Step(Equation eq, String explanation, int difficulty)`, where 
 * `eq` is the equation after being manipulated by the algorithm
 * `explanation` is a basic explanation of what was done in this step (don't worry about it too much for now)
-* `difficulty` is the basic difficulty of the step, on a scale 0-9 (again, don't worry about this one too much).
+* `difficulty` is the basic difficulty of the step, on a scale 0-9
+
+Don't worry about getting the "smarts" perfect. If your algorithm can't run, return 0. If it _really_ should run, return 7-9. If it should maybe run, 3-4. These values are actually barely used in the current implementation.
 
 ## Making the Solver Use Your Algorithm
 While writing an algorithm it's a good idea have it working so you can test it. To do this, first figure out the function of your algorithm. In the example of combining like terms, it could work on a single expression, or on an equation. Some `Algorithm`s, however, would only be applicable to an equation (e.g. subtracting something from both sides of the equation). **You need to decide which of these categories your Algorithm falls under.** Go to `com.github.nateowami.solve4x.solver.Solver#ArrayList<Algorithm> getAlgorithms(SolveFor selection)`. There is a switch statement there. Make sure your algorithm is added to the `ArrayList` in that method only if your algorithm is applicable for the argument passed. 
